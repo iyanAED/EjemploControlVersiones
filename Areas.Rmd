@@ -1,0 +1,19 @@
+---
+title: "Areas"
+author: "Iyán Álvarez"
+date: "2025-10-08"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Area círculo
+
+```{r}
+r<-0.5
+Area<- pi*r^2
+```
+
+
